@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const houseController_1 = require("../controllers/houseController");
+const router = (0, express_1.Router)();
+router.get('/', houseController_1.getHouses);
+router.get('/:id', houseController_1.getHouseById);
+router.post('/', houseController_1.createHouse);
+router.put('/:id', houseController_1.updateHouse);
+router.delete('/:id', houseController_1.deleteHouse);
+exports.default = router;
